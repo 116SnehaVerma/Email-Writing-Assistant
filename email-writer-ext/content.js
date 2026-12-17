@@ -106,7 +106,7 @@ function injectButton() {
       };
 
       const res = await fetch(
-        'https://email-reply-generator-production-1037.up.railway.app/api/email/generate',
+        'http://localhost:8080/api/email/generate',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

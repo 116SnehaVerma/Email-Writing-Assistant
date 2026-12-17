@@ -6,14 +6,17 @@ The project consists of:
 - ✅ Spring Boot Backend (AI + API layer)
 - ✅ React (Vite) Frontend (Web UI)
 - ✅ Chrome Extension (Gmail integration)
-- ✅ Railway Deployment (Cloud hosting)
+- ✅ Cloud Deployment Ready (Render / Railway + Vercel)
 
 ---
 
 ## 🚀 Live URLs
 
+### Live Demo (Frontend)
+_Add your Vercel URL here after deployment_
+
 ### Backend API
-(https://email-reply-generator-production-8c99.up.railway.app/)
+_Add your Render / Railway URL here after deployment_
 
 ### API Endpoint
 POST /api/email/generate
@@ -41,13 +44,13 @@ POST /api/email/generate
 - Gmail DOM Injection
 
 ### Deployment
-- Railway (Frontend + Backend)
+- Render / Railway (Backend) & Vercel (Frontend)
 
 ---
 
 ## 📂 Project Structure
 
-Email-Reply-Generator/
+Email-Writing-Assistant/
 │
 ├── email-writer-sb/        # Spring Boot backend
 ├── email-writer-react/     # React frontend
@@ -99,7 +102,7 @@ Request Body:
 1. Open Chrome → chrome://extensions
 2. Enable Developer Mode
 3. Click Load unpacked
-4. Select chrome-extension folder
+4. Select `email-writer-ext` folder (update the backend URL in `manifest.json` and `content.js` if using a deployed API)
 
 ---
 
@@ -123,4 +126,4 @@ npx serve -s dist -l $PORT
 
 ## 👨‍💻 Author
 
-Khileshwari Deshmukh
+[Sneha Verma](https://github.com/116SnehaVerma)

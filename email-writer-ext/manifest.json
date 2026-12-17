@@ -5,7 +5,7 @@
   "manifest_version": 3,
   "permissions": ["activeTab", "storage"],
   "host_permissions": [
-     "https://email-reply-generator-production-1037.up.railway.app/*",
+    "http://localhost:8080/*",
     "*://mail.google.com/*"
   ],
     "content_scripts": [
