@@ -16,7 +16,7 @@ The project consists of:
 _Add your Vercel URL here after deployment_
 
 ### Backend API
-_Add your Render / Railway URL here after deployment_
+https://email-writing-assistant-k1xb.onrender.com
 
 ### API Endpoint
 POST /api/email/generate

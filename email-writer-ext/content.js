@@ -106,7 +106,7 @@ function injectButton() {
       };
 
       const res = await fetch(
-        'http://localhost:8080/api/email/generate',
+        'https://email-writing-assistant-k1xb.onrender.com/api/email/generate',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
