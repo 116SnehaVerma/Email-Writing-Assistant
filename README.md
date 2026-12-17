@@ -1,5 +1,10 @@
 # 📧 Email Reply Generator (AI-Powered)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://email-writing-assistant.vercel.app/)
+[![Backend API](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=000)](https://email-writing-assistant-k1xb.onrender.com)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](email-writer-sb)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=000)](email-writer-react)
+
 An AI-powered **Email Reply Generator** that helps users generate context-aware, tone-based email replies instantly.
 
 The project consists of:
@@ -10,13 +15,19 @@ The project consists of:
 
 ---
 
+## 📸 Live Demo Preview
+
+![Email Reply Generator Demo](assets/demo-screenshot.png)
+
+---
+
 ## 🚀 Live URLs
 
-### Live Demo (Frontend)
-https://email-writing-assistant.vercel.app/
+### 🌐 Live Demo (Frontend)
+👉 **[https://email-writing-assistant.vercel.app/](https://email-writing-assistant.vercel.app/)**
 
-### Backend API
-https://email-writing-assistant-k1xb.onrender.com
+### ⚙️ Backend API
+👉 **[https://email-writing-assistant-k1xb.onrender.com](https://email-writing-assistant-k1xb.onrender.com)**
 
 ### API Endpoint
 POST /api/email/generate
