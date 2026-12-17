@@ -13,7 +13,7 @@ The project consists of:
 ## 🚀 Live URLs
 
 ### Live Demo (Frontend)
-_Add your Vercel URL here after deployment_
+https://email-writing-assistant.vercel.app/
 
 ### Backend API
 https://email-writing-assistant-k1xb.onrender.com
